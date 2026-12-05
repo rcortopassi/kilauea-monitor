@@ -1,6 +1,21 @@
 {
   "alertas": [
     {
+      "id": "FF795813-256A-421B-AD15-C4C942A2A67B",
+      "trad_ok": true,
+      "titulo": "Muliwai a Pele Overlook Closed Until Repairs Are Complete",
+      "titulo_pt": "Mirante Muliwai a Pele fechado até que os reparos sejam concluídos",
+      "desc": "The Muliwai a Pele overlook on Chain of Craters Road is closed until repairs to its wooden platform are completed.",
+      "desc_pt": "O mirante Muliwai a Pele na Chain of Craters Road está fechado até que os reparos em sua plataforma de madeira sejam concluídos.",
+      "cat": "closure",
+      "url": "https://www.nps.gov/places/muliwai-a-pele.htm",
+      "data": "2026-12-04",
+      "local_pt": "",
+      "local_en": "",
+      "lat": null,
+      "lng": null
+    },
+    {
       "id": "031E225F-49AB-4264-9DD6-4402E620DC1B",
       "trad_ok": true,
       "titulo": "Kīlauea eruption",
@@ -76,5 +91,5 @@
       "lng": -155.292
     }
   ],
-  "atualizado_em": "2026-12-05T00:00:31+00:00"
+  "atualizado_em": "2026-12-05T03:53:44+00:00"
 }
