@@ -1,8 +1,8 @@
 {
   "color_code": "YELLOW",
   "alert_level": "ADVISORY",
-  "notice_identifier": "DOI-USGS-HVO-2026-12-05T17:38:27+00:00",
-  "sent_utc": "2026-12-05 18:08:08",
-  "sent_unixtime": 1796494088,
+  "notice_identifier": "DOI-USGS-HVO-2026-12-06T18:07:55+00:00",
+  "sent_utc": "2026-12-06 19:00:03",
+  "sent_unixtime": 1796583603,
   "fase": "pausa"
 }
