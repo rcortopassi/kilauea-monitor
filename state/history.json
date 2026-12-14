@@ -178,5 +178,11 @@
     "de": "YELLOW",
     "para": "ORANGE",
     "notice": "DOI-USGS-HVO-2026-12-08T23:19:11+00:00"
+  },
+  {
+    "quando_unix": 1797284237,
+    "de": "ORANGE",
+    "para": "ORANGE",
+    "notice": "DOI-USGS-HVO-2026-12-14T08:25:41+00:00"
   }
 ]
