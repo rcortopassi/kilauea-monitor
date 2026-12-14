@@ -1,0 +1,33 @@
+name: Vigia do monitor
+
+# Rede de seguranca (14/12/2026): se nao houver nenhuma execucao viva do monitor, dispara uma.
+# Independe da corrente do monitor.yml; o agendador do GitHub atrasa, mas com 4 horarios por
+# hora algum disparo chega bem antes dos buracos de 8 a 16 h que existiam.
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: kilauea-vigia
+  cancel-in-progress: true
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Religar o monitor se estiver parado
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VIVAS=$(gh run list -R ${{ github.repository }} -w monitor.yml -L 20 --json status \
+            -q '[.[] | select(.status != "completed")] | length')
+          echo "execucoes vivas do monitor: $VIVAS"
+          if [ "$VIVAS" = "0" ]; then
+            echo "monitor parado: religando"
+            gh workflow run monitor.yml --ref main -R ${{ github.repository }} -f voltas=66
+          fi

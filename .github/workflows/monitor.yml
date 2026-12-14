@@ -43,7 +43,12 @@ jobs:
           git config user.name "kilauea-bot"
           git config user.email "actions@users.noreply.github.com"
           N="${{ inputs.voltas || '66' }}"
+          # TETO POR TEMPO (14/12/2026). Cada volta leva ~5,5 min (sleep + monitor.py), entao 66
+          # voltas davam 363 min e o job morria no timeout de 350 ANTES de encadear: a corrente
+          # nunca funcionou e sobravam buracos de 8 a 16 h. O laco agora para sozinho aos 315 min.
+          INICIO=$(date +%s)
           for i in $(seq 1 $N); do
+            if [ $(( $(date +%s) - INICIO )) -ge $((315 * 60)) ]; then echo "teto de 315 min: encadeando"; break; fi
             echo "::group::verificacao $i de $N ($(date -u +%H:%M:%S) UTC)"
             # o job dura horas com o codigo do checkout inicial; sem este pull ele
             # continuaria publicando a versao velha por cima de qualquer commit novo
@@ -84,7 +89,16 @@ jobs:
       # encadeia (a nova ja esta vigiando); senao cada cancelamento geraria outro
       # disparo e a corrente viraria um laco de cancela-dispara.
       - name: Encadear a proxima execucao
-        if: ${{ !cancelled() }}
+        # always(): roda tambem se o job estourar o tempo. Para nao virar laco de
+        # cancela-dispara, so encadeia se NAO houver outra execucao viva (quando esta foi
+        # cancelada por uma mais nova, a nova aparece aqui e nada e disparado).
+        if: ${{ always() }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run monitor.yml --ref main -R ${{ github.repository }} -f voltas=66
+        run: |
+          VIVAS=$(gh run list -R ${{ github.repository }} -w monitor.yml -L 20 --json databaseId,status \
+            -q '[.[] | select(.status != "completed" and .databaseId != ${{ github.run_id }})] | length')
+          echo "outras execucoes vivas: $VIVAS"
+          if [ "$VIVAS" = "0" ]; then
+            gh workflow run monitor.yml --ref main -R ${{ github.repository }} -f voltas=66
+          fi
