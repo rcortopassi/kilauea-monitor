@@ -10,41 +10,16 @@
   ],
   "lives_link": [],
   "fotos": {
-    "slug": "/observatories/hvo/news/photo-video-chronology-kilauea-summit-eruption-episode-57",
-    "titulo": "Photo & Video Chronology — Kīlauea summit eruption episode 57",
-    "ep": 57,
-    "data": "",
-    "url": "https://www.usgs.gov/observatories/hvo/news/photo-video-chronology-kilauea-summit-eruption-episode-57",
+    "slug": "galeria-ep-58",
+    "ep": 58,
+    "data": "2026-12-14",
+    "titulo": "Kilauea summit episode 58",
+    "url": "https://www.usgs.gov/volcanoes/kilauea/multimedia",
     "itens": [
       {
-        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/half_width/public/media/images/20261123_134341000_iOS.jpg?itok=jeK1BU4p",
-        "cap_en": "Color photograph of a lava fountain erupting at night",
-        "cap_pt": "Fotografia colorida de uma fonte de lava em erupção à noite"
-      },
-      {
-        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/half_width/public/media/images/20261123_122530532_iOS.jpg?itok=tida3Qve",
-        "cap_en": "Color photograph of eruption plume lighting up sky in distance with road in foreground",
-        "cap_pt": "Fotografia colorida da pluma de erupção iluminando o céu à distância com a estrada em primeiro plano"
-      },
-      {
-        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/half_width/public/media/images/20261123_151553177_iOS.jpg?itok=kCHiWH8U",
-        "cap_en": "Color photograph of mountain and moon illuminated in eruption glow",
-        "cap_pt": "Fotografia colorida da montanha e da lua iluminadas pelo brilho da erupção"
-      },
-      {
-        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/half_width/public/media/images/IMG_4637.JPG?itok=Z0S7xTm1",
-        "cap_en": "Color photograph of lava fountain at night",
-        "cap_pt": "Fotografia colorida da fonte de lava à noite"
-      },
-      {
-        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/half_width/public/media/images/IMG_4639.JPG?itok=xf8B14UY",
-        "cap_en": "Color photograph of lava fountain and lava flow at night",
-        "cap_pt": "Fotografia colorida da fonte de lava e do fluxo de lava à noite"
-      },
-      {
-        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/half_width/public/media/images/IMG_4657.JPG?itok=6GuOsVgK",
-        "cap_en": "Color photograph of lava fountain at night",
-        "cap_pt": "Fotografia colorida da fonte de lava à noite"
+        "src": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/full_width/public/media/images/1_multimediaFile-4805.jpg?itok=gxjjYkU2",
+        "cap_en": "Lava fountain at night with lava channels flowing from it's base",
+        "cap_pt": "Fonte de lava à noite com canais de lava fluindo da base"
       }
     ]
   },
